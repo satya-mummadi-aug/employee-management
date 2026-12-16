@@ -41,6 +41,19 @@ EmployX is a web-based application developed using React, Java, Spring Boot, and
 - MySQL Workbench
 - Postman
 - Git & GitHub
+  ## 🔗 API Endpoint
+
+**Base URL:**
+http://localhost:8081
+
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/employees` | Get all employees |
+| POST | `/api/employees` | Add a new employee |
+| PUT | `/api/employees/{id}` | Update employee |
+| DELETE | `/api/employees/{id}` | Delete employee |
+
+
 
 ## 📂 Project Structure
 
