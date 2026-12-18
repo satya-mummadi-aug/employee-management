@@ -1,21 +1,24 @@
-
 # EmployX – Employee Management System
 
-A full-stack Employee Management System designed to manage employee records efficiently with a modern and user-friendly interface.
+A full-stack Employee Management System built to simplify employee record management with a modern, responsive, and user-friendly dashboard.
 
 ## 🚀 Project Overview
 
-EmployX is a web-based application developed using React, Java, Spring Boot, and MySQL. It provides REST APIs to perform employee management operations.
+EmployX is a full-stack web application developed using React.js, Java, Spring Boot, and MySQL. It allows users to manage employee information through a React frontend connected to REST APIs.
 
-## ✨ Features
+## ✨ Key Features
 
 - Add new employees
-- View all employees
-- Update employee details
+- View all employee records
+- Update employee information
 - Delete employee records
+- Search employees
+- Filter employees by department
+- Sort employees by salary
+- Export employee data to CSV
 - REST API integration
-- Database connectivity
-- Responsive user interface
+- MySQL database connectivity
+- Responsive dashboard
 
 ## 🛠️ Technologies Used
 
@@ -34,8 +37,9 @@ EmployX is a web-based application developed using React, Java, Spring Boot, and
 - HTML5
 - CSS3
 - Bootstrap
+- Vite
 
-### Tools
+### Development Tools
 - Visual Studio Code
 - IntelliJ IDEA
 - MySQL Workbench
@@ -58,7 +62,7 @@ http://localhost:8081
 ## 📂 Project Structure
 
 ```text
-Employee-Management-System/
+EmployX/
 │
 ├── employee-management/          # Spring Boot Backend
 │   ├── src/
@@ -72,41 +76,73 @@ Employee-Management-System/
     └── README.md
 ```
 
-## ⚙️ Installation & Setup
+## ⚙️ Backend Setup
 
-### 1. Clone Backend
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/satya-mummadi-aug/employee-management.git
 ```
 
-### 2. Run Backend
+### 2. Configure MySQL
+
+Create a database named:
+
+```sql
+CREATE DATABASE employee_management;
+```
+
+Configure your MySQL username and password in `application.properties`.
+
+### 3. Run Spring Boot
 
 Open the backend project in your IDE and run the main Spring Boot application.
 
-### 3. Clone Frontend
+Backend URL:
+
+```text
+http://localhost:8081
+```
+
+## ⚙️ Frontend Setup
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/satya-mummadi-aug/EmployX-Management.git
 ```
 
-### 4. Install Dependencies
+### 2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 5. Start Frontend
+### 3. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
+Open the frontend URL:
+
+```text
+http://localhost:5173/EmployX-Management/
+```
+
+## 🔗 API Endpoint
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/employees` | Retrieve employees |
+
+The application also supports employee creation, updating, and deletion through its REST API.
+
 ## 👨‍💻 Developer
 
 **Satyasaipavan Mummadi**
 
-GitHub: https://github.com/satya-mummadi-aug
+GitHub: [satya-mummadi-aug](https://github.com/satya-mummadi-aug)
 
 ## 📌 Project Status
 
@@ -114,4 +150,4 @@ Developed as a Full Stack Java Development Project.
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
+⭐ If you find this project useful, feel free to explore the repositories!

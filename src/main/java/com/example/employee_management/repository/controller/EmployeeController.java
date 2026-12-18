@@ -13,7 +13,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/employees")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://employ-x-management-z33i.vercel.app"
+})
 public class EmployeeController {
 
     private final EmployeeRepository employeeRepository;
