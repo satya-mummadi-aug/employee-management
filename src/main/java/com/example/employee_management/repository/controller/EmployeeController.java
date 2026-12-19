@@ -15,7 +15,7 @@ import java.util.List;
 @RequestMapping("/api/employees")
 @CrossOrigin(origins = {
     "http://localhost:5173",
-    "https://employ-x-management-z33i.vercel.app"
+    "https://employx-management.onrender.com"
 })
 public class EmployeeController {
 
